@@ -1,6 +1,6 @@
 ---
 description: 'n8n ESLint rules for community nodes'
-globs: **/*.ts, .eslintrc*, eslint.config.*
+globs: "**/*.ts, .eslintrc*, eslint.config.*"
 alwaysApply: false
 ---
 
